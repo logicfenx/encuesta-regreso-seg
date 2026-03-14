@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/encuesta-regreso-seg",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a encuesta-regreso-seg",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/encuesta-regreso-seg.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://www.stockbitcoin.icu/encuesta-regreso-seguro/"
+    },
+    "homepage": "https://www.stockbitcoin.icu/encuesta-regreso-seguro/"
+}
